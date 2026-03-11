@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@hono/react-renderer':
         specifier: ^1.0.1
-        version: 1.0.1(hono@4.12.3)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        version: 1.0.1(hono@4.12.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       '@react-email/components':
         specifier: ^1.0.8
         version: 1.0.8(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
@@ -33,8 +33,8 @@ importers:
         specifier: ^0.45.1
         version: 0.45.1
       hono:
-        specifier: ^4.12.3
-        version: 4.12.3
+        specifier: ^4.12.7
+        version: 4.12.7
       jose:
         specifier: ^6.1.3
         version: 6.1.3
@@ -2913,8 +2913,8 @@ packages:
   headers-polyfill@4.0.3:
     resolution: {integrity: sha512-IScLbePpkvO846sIwOtOTDjutRMWdXdJmXdMvk6gCBHxFO8d+QKOQedyZSxFTTFYRSmlgSTDtXqqq4pcenBXLQ==}
 
-  hono@4.12.3:
-    resolution: {integrity: sha512-SFsVSjp8sj5UumXOOFlkZOG6XS9SJDKw0TbwFeV+AJ8xlST8kxK5Z/5EYa111UY8732lK2S/xB653ceuaoGwpg==}
+  hono@4.12.7:
+    resolution: {integrity: sha512-jq9l1DM0zVIvsm3lv9Nw9nlJnMNPOcAtsbsgiUhWcFzPE99Gvo6yRTlszSLLYacMeQ6quHD6hMfId8crVHvexw==}
     engines: {node: '>=16.9.0'}
 
   html-escaper@2.0.2:
@@ -4629,13 +4629,13 @@ snapshots:
 
   '@floating-ui/utils@0.2.10': {}
 
-  '@hono/node-server@1.19.9(hono@4.12.3)':
+  '@hono/node-server@1.19.9(hono@4.12.7)':
     dependencies:
-      hono: 4.12.3
+      hono: 4.12.7
 
-  '@hono/react-renderer@1.0.1(hono@4.12.3)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
+  '@hono/react-renderer@1.0.1(hono@4.12.7)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)':
     dependencies:
-      hono: 4.12.3
+      hono: 4.12.7
       react: 19.2.4
       react-dom: 19.2.4(react@19.2.4)
 
@@ -4794,7 +4794,7 @@ snapshots:
 
   '@modelcontextprotocol/sdk@1.27.0(zod@3.25.76)':
     dependencies:
-      '@hono/node-server': 1.19.9(hono@4.12.3)
+      '@hono/node-server': 1.19.9(hono@4.12.7)
       ajv: 8.18.0
       ajv-formats: 3.0.1(ajv@8.18.0)
       content-type: 1.0.5
@@ -4804,7 +4804,7 @@ snapshots:
       eventsource-parser: 3.0.6
       express: 5.2.1
       express-rate-limit: 8.2.1(express@5.2.1)
-      hono: 4.12.3
+      hono: 4.12.7
       jose: 6.1.3
       json-schema-typed: 8.0.2
       pkce-challenge: 5.0.1
@@ -6628,7 +6628,7 @@ snapshots:
 
   headers-polyfill@4.0.3: {}
 
-  hono@4.12.3: {}
+  hono@4.12.7: {}
 
   html-escaper@2.0.2: {}
 
